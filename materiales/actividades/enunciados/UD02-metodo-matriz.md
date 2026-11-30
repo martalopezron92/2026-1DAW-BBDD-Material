@@ -6,20 +6,21 @@ La matriz entidad × entidad solo representa relaciones de dos en dos. Por eso u
 
 ### Pasos
 
-1.  Construir la matriz con verbos. En cada casilla se escribe el verbo (o la frase) de la relación, nunca una cruz. Si entre dos entidades hay dos relaciones distintas, se escriben las dos por separado en la misma casilla.
-2.  Localizar los triángulos. Un triángulo son tres entidades A, B, C con las casillas A–B, B–C y A–C ocupadas. Se apuntan todos.
-3.  Primero, los triángulos de un solo hecho. Para cada triángulo, intentar escribir una sola frase-fila que use las tres entidades y las tres casillas. Si se puede, las tres casillas son trozos del mismo hecho:
-    1.  ¿Alguna entidad queda determinada por una sola de las otras? → Caso 4, falsa ternaria. Quedan dos binarias: la que une la entidad dependiente con aquella de la que depende, y la otra pareja. La tercera casilla se borra.
-    2.  Si no, prueba de datos: inventar 3 o 4 filas, partir en binarias y volver a unir.
-        ▪ Salen filas espurias → Caso 1, ternaria. Se borran las tres casillas y se apunta una relación de grado 3. Sus cardinalidades se obtienen fijando dos entidades y contando la tercera.
-        ▪ No salen → Caso 4.
-4.  Después, los triángulos de hechos distintos. Con la matriz ya limpia, para cada triángulo que quede y para cada una de sus tres casillas, preguntar: ¿se deduce siempre de las otras dos?
-    ◦ Para que se deduzca, se cumplen las tres condiciones: se llega por el camino, el camino da una respuesta única (o exactamente el mismo conjunto si la relación es N:M) y significa lo mismo, sin excepciones en el enunciado.
-    ◦ Alguna casilla se deduce → Caso 2, ciclo redundante. Se borra esa casilla.
-    ◦ Ninguna se deduce → Caso 3, ciclo no redundante. Se mantienen las tres.
-5.  Repasar. Cada casilla borrada puede deshacer otros triángulos que la usaban: se tachan y no se analizan. El camino de un ciclo puede pasar por una ternaria ya resuelta.
-6.  Tabla de hechos. Pasar el resultado a una tabla con una fila por relación: nombre, frase-fila, entidades y grado. Esta tabla, no la matriz, es la que se convierte en el diagrama E/R.
-Por qué este orden: si se buscan ciclos antes de resolver las ternarias, los tres trozos de una ternaria parecen un ciclo, y el alumno acaba borrando uno de ellos como "redundante". Es el error más frecuente con este método.
+1. **Construir la matriz con verbos.** En cada casilla se escribe el verbo (o la frase) de la relación, nunca una cruz. Si entre dos entidades hay dos relaciones distintas, se escriben las dos por separado en la misma casilla.
+2. **Localizar los triángulos.** Un triángulo son tres entidades A, B, C con las casillas A–B, B–C y A–C ocupadas. Se apuntan todos.
+3. **Primero, los triángulos de un solo hecho.** Para cada triángulo, intentar escribir **una sola frase-fila** que use las tres entidades y las tres casillas. Si se puede, las tres casillas son trozos del mismo hecho:
+   1. ¿Alguna entidad queda determinada por **una sola** de las otras? → **Caso 4, falsa ternaria.** Quedan dos binarias: la que une la entidad dependiente con aquella de la que depende, y la otra pareja. La tercera casilla se borra.
+   2. Si no, **prueba de datos**: inventar 3 o 4 filas, partir en binarias y volver a unir.
+      - Salen filas espurias → **Caso 1, ternaria.** Se borran las tres casillas y se apunta una relación de grado 3. Sus cardinalidades se obtienen fijando dos entidades y contando la tercera.
+      - No salen → **Caso 4.**
+4. **Después, los triángulos de hechos distintos.** Con la matriz ya limpia, para cada triángulo que quede y para cada una de sus tres casillas, preguntar: ¿se deduce siempre de las otras dos?
+   - Para que se deduzca, se cumplen las tres condiciones: se llega por el camino, el camino da una respuesta única (o exactamente el mismo conjunto si la relación es N:M) y significa lo mismo, sin excepciones en el enunciado.
+   - Alguna casilla se deduce → **Caso 2, ciclo redundante.** Se borra esa casilla.
+   - Ninguna se deduce → **Caso 3, ciclo no redundante.** Se mantienen las tres.
+5. **Repasar.** Cada casilla borrada puede deshacer otros triángulos que la usaban: se tachan y no se analizan. El camino de un ciclo puede pasar por una ternaria ya resuelta.
+6. **Tabla de hechos.** Pasar el resultado a una tabla con una fila por relación: nombre, frase-fila, entidades y grado. Esta tabla, no la matriz, es la que se convierte en el diagrama E/R.
+
+**Por qué este orden:** si se buscan ciclos antes de resolver las ternarias, los tres trozos de una ternaria parecen un ciclo, y el alumno acaba borrando uno de ellos como "redundante". Es el error más frecuente con este método.
 
 ## G1 — Biblioteca 
 
