@@ -42,7 +42,11 @@ Una empresa tiene varias sedes. Cada sede tiene varios departamentos y cada depa
 ### Versión B. 
 Igual que la A, pero algunos empleados están desplazados temporalmente a una sede distinta de la de su departamento.
 
+## G5 - Red de talleres
 
-## G4 - Conservatorio
+Una red de talleres de reparación tiene varios talleres (código, dirección). Los mecánicos (DNI, nombre, teléfono) pueden trabajar en varios talleres de la red, y en cada taller trabajan varios mecánicos. De las marcas de vehículos (código, nombre) se quiere saber en cuáles está certificado cada mecánico; un mecánico puede estar certificado en varias marcas. Cada taller tiene contrato con varias marcas. Para organizar las citas, el responsable de cada taller decide qué marcas atiende cada uno de sus mecánicos en ese taller. Así, un mecánico puede encargarse de Seat en un taller y de Renault en otro.
+
+
+## G6 - Conservatorio
 
 Un conservatorio organiza su enseñanza por departamentos (código, nombre), como cuerda, viento o percusión. Cada profesor (código, nombre, teléfono) pertenece a un único departamento. Cada instrumento (código, nombre) pertenece a un único departamento. Un profesor está habilitado para enseñar uno o varios instrumentos, que pueden ser de un departamento distinto al suyo. Los alumnos (expediente, nombre, fecha de nacimiento) estudian uno o varios instrumentos y, para cada instrumento que estudian, tienen un único profesor. Un mismo profesor puede dar clase a un alumno de varios instrumentos, y un instrumento lo enseñan varios profesores. Se quiere saber a qué departamentos está adscrito cada alumno: un alumno está adscrito a los departamentos de los instrumentos que estudia. Además, el conservatorio organiza audiciones (código, fecha). Cada audición está dedicada a un único instrumento y en ella participan varios alumnos. Se quiere saber qué alumnos tocan qué instrumento en cada audición.
