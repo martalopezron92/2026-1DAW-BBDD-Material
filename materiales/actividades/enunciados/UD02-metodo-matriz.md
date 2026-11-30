@@ -29,7 +29,7 @@ Una biblioteca municipal quiere gestionar sus préstamos. De cada libro se guard
 ## G2 — Academia de idiomas
 
 ### Versión A. 
-Una academia ofrece varios idiomas. Cada idioma lo imparte un único profesor, y un profesor puede impartir varios idiomas. Los alumnos se matriculan en uno o varios idiomas.
+Una academia ofrece varios idiomas. Cada idioma lo imparte un único profesor, y un profesor puede impartir varios idiomas. Los alumnos se matriculan en uno o varios idiomas. El alumno tendrá tantos profesores como idiomas curse.
 
 ### Versión B. 
 Una academia ofrece varios idiomas. Cada idioma lo imparten varios profesores. Al matricularse, el alumno elige con qué profesor cursa cada idioma. Un alumno puede cursar varios idiomas, cada uno con un solo profesor. Además, se quiere saber qué idiomas está capacitado para impartir cada profesor.
